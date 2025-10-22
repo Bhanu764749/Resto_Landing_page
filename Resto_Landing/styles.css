@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: url(image/background2.jpg);
+    color: white;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 100px 0px 50px;
+    height: 70px;
+    align-items: center;
+}
+.links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+.nav-1 {
+    display: flex;
+    align-items: center;
+    gap: 120px;
+}
+.logo {
+    color: orange;
+    font-size: 20px;
+    font-weight: 600;
+}
+.links li {
+    cursor: pointer;
+    font-size: 19px;
+    color: orange;
+}
+.icons {
+    display: flex;
+    gap: 35px;
+}
+.icons i {
+    color: black;
+    font-size: 25px;
+}
+.hero {
+    display: flex;
+}
+.left {
+    display: flex;
+    flex-direction: column;
+    padding-left: 240px;
+}
+.left1 {
+    font-size: 30px;
+    font-style: italic;
+}
+.left2 {
+    font-size: 85px;
+    font-weight: 600;
+}
+.left3 {
+    font-size: 25px;
+    font-style: italic;
+    color: orange;
+}
+.left4 {
+    border: 2px solid white;
+    padding: 5px 15px;
+    border-radius: 30px;
+}
+.food {
+    border: 2px solid white;
+    border-radius: 50%;
+}
+#food {
+    background: url(image/food.png);
+    width: 500px;
+    height: 500px;
+    background-size: cover;
+}
+.items{
+    margin-top: -50px;
+    gap: 20px;
+}
+#food1,
+#food2,
+#food3,
+#food4 {
+    border: 2px solid white;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+#food1 {
+    background: url(image/food1.jpg);
+    background-size: cover;
+}
+#food2 {
+    background: url(image/food2.jpg);
+    background-size: cover;
+}
+#food3 {
+    background: url(image/food3.jpg);
+    background-size: cover;
+}
+#food4 {
+    background: url(image/food4.jpg);
+    background-size: cover;
+}
